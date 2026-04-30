@@ -1,0 +1,16 @@
+{
+  "name": "GYconnect",
+  "short_name": "GYconnect",
+  "description": "Your Safe Space to Connect - Privacy-focused platform for the LGBTQ+ community",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#FF6B6B",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
